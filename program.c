@@ -4,7 +4,7 @@
 int main()
 {
 	int x = 100;
-	printf("Hello world\n");
+	printf("Witaj piękny świecie!\n");
 	printf("Wartość liczby: %04d\n", x);
 	double pole_kola = x*x*M_PI;
 	int pole_kwadratu = x*x;
