@@ -11,5 +11,5 @@ int main()
 	printf("pole koła: %.3f", pole_kola);
 	printf("pole kwadratu: %d\n", pole_kwadratu);
 
-	return 0;
+	return 1;
 }
