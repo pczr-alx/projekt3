@@ -1,0 +1,38 @@
+Krótki podręcznik vima : 
+I albo Insert - aby zacząć edycję
+Esc :wq - zapisz i wyjdź
+Esc :q!  - wyjdź bez zapisywania
+
+
+git log --format=short --reflog --graph
+
+
+Poziomy konfliktowości merge:
+    Będąc w gałęzi A wykonujemy git merge B
+    1. fast-forward - tylko gałąź B się zmieniła, A się nie zmieniała od czasu rozejścia się gałęzi (albo ogólniej: B zawiera już wszystkie zmiany z A); nie ma żadnych konfliktów
+    2. automatyczny merge - obie gałęzie się zmieniały, ale w sposób niekolizyjny: osobne pliki lub EWENTUALNIE różne linie w tym samym pliku
+    Jeśli użyjemy opcji --no-commit, to git zachowa się jak w wersji 3., mimo że dał radę sam scalić zmiany; ale nie tworzy commita, tylko czeka na to, co my zrobimy
+    3. konflikt - zmiany w tym samym pliku, których git nie rozwiązuje samodzielnie - git zatrzymuje się w stanie CONFLICT, trzeba przejrzeć pliki, utworzyć wersję finalną i zakomitować
+
+
+
+Załóżmy, że zmiany wykonane w develop chcemy docelowo umieścić w gałęzi master.
+Strategie scalania zmian w różnych gałęziach:
+    
+    1) wersja uproszczona: będąc w gałęzi master wykonujemy git merge develop
+    
+    2) wersja rozbudowana:
+        - będąc w develop pobieramy zmiany z master, rozwiązujemy wszystkie konflikty, testujemy itp.,
+        - będąc w master wykonujemy git merge develop - to powinno sprowadzać się do fast-forward, bez żadnych konfliktów
+    2a) pierwszy etap synchronizacji za pomocą
+        git merge master
+        - polecam, gdy zmiany są jakoś od siebie zależne, a scalenie nie jest oczywiste
+        - ten sposób odpowiada filozofii "rejestruj wszystko tak, jak naprawdę się odbywało"
+    2b) pierwszy etap synchronizacji za pomocą
+        git rebase master
+        - założenie: develop to jest gałąź lokalna, nie dzielona między użytkownikami
+        - rozwiązujemy ewentualne konflikty
+        - ale polecam rebase raczej do sytuacji bez konfliktów, gdy zmiany w develop i master były od siebie niezależne i "wszystko jedno" w jakiej kolejności zostaną przedstawione
+        - ten sposób odpowiada filozofii "piszemy książkę o tym, jak powstawał projekt" i chcemy, żeby historia była czytelna
+		
+		

@@ -1,0 +1,364 @@
+pwd
+ls
+date
+find -name '*.jpg'
+for i in `seq 5 10`; do echo $i; done
+git config
+git config show
+git config user
+git help config 
+git config list
+git init
+git commit
+git config --global user.email "p.czarnik@alx.pl"
+git config --global user.name "Patryk"
+git commit
+git add main.txt
+git status
+git commit
+git status
+git add main.txt ala.txt 
+git status
+git commit
+git status
+git add basia.txt 
+git commit
+git status
+git commit -m "W końcu dodajemy plik basia"
+git log
+git log --one-line
+git log --oneline
+
+git status
+git add *.txt
+git status
+git restore main.txt
+git status
+git restore --staged main.txt
+git status
+git restore main.txt
+git status
+git commit -m "opis kota Ali"
+git status
+git add ala.txt 
+git commit --amend -m "Opis kota Ali z poprawką"
+git log
+git log --reflog 
+git log --reflog --graph
+git log --format=short --reflog --graph
+git status
+git add basia.txt 
+git status
+git commit -m "usunięcie pliku basia.txt"
+git log --format=short --reflog --graph
+git show 3ff5258e3b580a7f02f1a8ef06578545d98f325a
+git diff 3ff5258e3b
+git diff 0d5aebbbca4e73d31d57c60d854388293c4103b3 67c2e30952346d78323f550b7fb8baae8dcf2fc0
+git log --format=short
+git checkout 67c2e3095234
+git checkout 12bd0e41fece468f540e1479e972f9c3e52eb2e6
+git checkout master
+git checkout 67c2e30952346d78323f550b7fb8baae8dcf2fc0
+git checkout 12bd0e41fece
+git status
+git add .
+git status
+git commit -m "Jeździec bez głowy"
+git checkout master
+git log --format=short
+git log --format=short --reflog --graph
+git commit -a -m "Dorota"
+git log --format=short --reflog --graph
+git log --format=oneline
+git reset --hard f04e37957e67b9b242dad04d3bef9ef422f8872b
+git status
+git commit -a
+git add .
+git commit -m "Ela jako następny commit po resecie"
+git log --format=oneline --reflog --graph
+git log --format=oneline  --graph
+git status
+git switch -c develop
+git commit -a -m "develop 1"
+git commit -a -m "develop 2"
+git switch master
+git add franka.txt 
+git commit -m "Franka"
+git commit -a -m "Filemon"
+git switch master
+git switch develop
+git add program.c main.txt 
+git status
+git commit -m "develop 3"
+git status
+git switch master
+git switch develop
+git switch master
+git switch develop
+git switch master
+git switch develop
+git status
+git switch master
+git switch develop
+git switch master
+git add nowy.txt 
+git commit -m "nowy plik w master"
+git switch develop
+git switch master
+git switch develop
+git status
+git switch master
+git switch develop
+git switch develop --force
+git switch master
+git switch develop
+git switch master
+git switch master -- force
+git switch master --force
+git switch develop
+git commit -am "Hello w programie C"
+git switch master
+git mv nowy.txt grazyna.txt
+git status
+git commit -m "Grażyna"
+git merge develop
+git status
+git log --format=short
+git log --format=short --graph
+git switch develop
+git switch master
+git switch develop
+git switch master
+git commit -m "Ela master"
+git commit -a -m "Ela master"
+git switch develop
+git commit -a -m "Ela develop"
+git switch master
+git switch develop
+git switch main
+git switch master
+git merge develop
+git status
+git merge --abort
+git status
+git merge develop
+git status
+git add main.txt 
+git commit
+git status
+git merge master
+git merge develop
+git commit -a -m "Hello world"
+git switch master
+git merge develop
+git rebase master
+git switch master
+git merge develop 
+git checkout develop
+git commit -a -m "zmiana develop"
+git switch master
+git commit -a -m "zmiana master"
+git checkout develop
+git commit -m "zera wiodące" program.c 
+git rebase master
+git status
+git add main.txt 
+git rebase --continue
+git status
+git switch master
+git merge develop
+git add  plik_master.txt 
+git cimmit -m "plik master"
+git commit -m "plik master"
+gti switch develop
+git switch develop
+git add plik_develop.txt 
+git commit -m "plik develop"
+gti switch master
+git remote add origin https://github.com/pczr-alx/projekt1.git
+git remote
+git push
+git push -u origin master
+git push -u origin develop
+exit
+git status
+git commit program.c 
+git switch develop
+git commit program.c 
+git push
+git push --all
+git switch master
+git pull
+git pull
+git pull
+git switch develop
+git merge --no-commit master
+git status
+git add program.c 
+git commit
+git switch master
+git pull
+git merge develop
+git push -all
+git push --all
+git status
+git pull
+git status
+git fetch
+git status
+git merge origin/master
+git status
+git pull
+git commit -a -m "wiek zwierząt"
+git status
+git pull
+git push
+exit
+git clone https://github.com/pczr-alx/projekt1.git
+git branch
+cd projekt1
+git branch
+git switch develop
+git branch
+git switch master
+git branch --remotes
+git branch --all
+exit
+git remote show origin
+git fetch
+git push
+git push
+pwd
+git status
+git pull
+git remote
+git remote add "glowne-repo" "https://github.com/pczr-alx/projekt3.git"
+git remote
+git fetch glowne-repo 
+git fetch glowne-repo
+git rebase glowne-repo/main
+git push
+git switch -c lokalna
+git add patryk_prywatny.txt 
+git commit -m "Zmiana lokalna"
+git switch master
+git switch main
+git pull glowne-repo
+git pull glowne-repo main
+git status
+git pull glowne-repo main
+git switch lokalna 
+git rebase master
+git rebase main
+git switch main
+git merge lokalna 
+git push
+git switch lokalna 
+git commit -m "kwadrat" program.c 
+git switch main
+git pull
+git pull glowne-repo main
+git status
+git merge --abort
+git status
+git rebase glowne-repo/main
+git switch lokalna 
+git rebase main
+git add program.c 
+git rebase --continue
+git switch main
+git pull
+git status
+git merge --abort
+git status
+git pull
+git push
+git merge lokalna 
+git push
+git remote
+git remote show origin
+git remote show glowne-repo 
+git pull
+git status
+git commit -a -m "słabe PI"
+git push
+git pull glowne-repo main
+git add program.c 
+git commit -m "Scalenie zmian dot pole_kola"
+git push
+exit
+git clone https://github.com/pczr-alx/projekt2.git projekt2-patryk
+cd projekt2-patryk/
+git pull
+git commit -a -m "Zmiana lokalna"
+git push
+git pull
+git pull
+git status
+git switch master
+git switch main
+git pull
+git switch patryk
+git rebase master
+git rebase main
+# tutaj weryfikacja i testy
+git switch main
+git pull
+git merge patryk
+git push
+git pull
+git pull
+git status -u
+git status
+git status -u
+history
+cd
+pwd
+ssh-keygen
+cd desktop
+git clone "git@github.com:pczr-alx/projekt3.git"
+ssh-add
+cd projekt3
+git status
+git add patryk.txt
+git commit -m "Plik Patryka"
+git push
+git remote
+git pull
+git add .
+git commit -m "Dodatkowa zmiana"
+git push
+git pull
+git add program.c 
+git commit -m "program - pierwsza wersja"
+git push
+git pull
+git status
+git add program.c 
+git commit -m "koło"
+git push
+git status
+git add *.png
+git commit -m "obrazki nt rebase"
+git push
+git fetch
+git rebase origin/main
+git status
+git push
+git pull
+git commit -a -m "mocne pi"
+git push
+git pull
+git pull
+git status
+git pull
+git stash
+git status
+git pull
+git stash apply
+git add program.c 
+git commit -m "Witaj piękny świecie"
+git pull
+git tag koniec_kursu
+git push --tags
+exit
